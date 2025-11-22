@@ -1,0 +1,17 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "йоу",
+      "author": "арина",
+      "year": 2012
+    }
+  ],
+  "readers": [
+    {
+      "id": "1",
+      "name": "арина",
+      "email": "arina@gmail.com"
+    }
+  ]
+}
